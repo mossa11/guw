@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact — Brolly Goods</title>
+  <meta name="description" content="Get in touch with the Brolly Goods fulfilment team. Real humans, four-hour replies, weekends included." />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="nav">
+    <div class="nav-inner">
+      <a href="index.html" class="brand">
+        <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <path d="M12 3v1M3 12a9 9 0 0 1 18 0c-1.5-1-3-1-4.5 0-1.5-1-3-1-4.5 0-1.5-1-3-1-4.5 0C6 11 4.5 11 3 12Z" stroke="#3a6ea5" stroke-width="1.6" stroke-linejoin="round" fill="#f1e6d2"/>
+          <path d="M12 12v7a2 2 0 0 0 4 0" stroke="#c97b63" stroke-width="1.6" stroke-linecap="round"/>
+        </svg>
+        Brolly Goods
+      </a>
+      <nav>
+        <ul class="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="contact.html" class="active">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container">
+        <span class="eyebrow">Say hello</span>
+        <h1>Step under the umbrella.</h1>
+        <p class="lead">Tell us about your store, your goods, and the shipping headaches you'd like to stop having. We'll reply within four hours.</p>
+      </div>
+    </section>
+
+    <section>
+      <div class="container contact-grid">
+        <div class="info-cards">
+          <div class="info-card">
+            <span>Email</span>
+            <strong>hello@brollygoods.co</strong>
+          </div>
+          <div class="info-card">
+            <span>Phone</span>
+            <strong>+44 (0) 20 7946 0118</strong>
+          </div>
+          <div class="info-card">
+            <span>Head office</span>
+            <strong>14 Linen Yard,<br/>London E1 6QL</strong>
+          </div>
+          <div class="info-card">
+            <span>Hours</span>
+            <strong>Mon–Sun · 07:00 – 21:00 GMT</strong>
+          </div>
+        </div>
+
+        <form onsubmit="event.preventDefault(); alert('Thanks — we\\'ll be in touch shortly.');">
+          <div>
+            <label for="name">Your name</label>
+            <input id="name" type="text" required placeholder="Jane Doe" />
+          </div>
+          <div>
+            <label for="email">Email</label>
+            <input id="email" type="email" required placeholder="jane@store.com" />
+          </div>
+          <div>
+            <label for="store">Store URL</label>
+            <input id="store" type="url" placeholder="https://yourstore.com" />
+          </div>
+          <div>
+            <label for="message">How can we help?</label>
+            <textarea id="message" required placeholder="Tell us what you ship, where, and what's going wrong…"></textarea>
+          </div>
+          <button class="btn btn-primary" type="submit">Send message</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <div class="brand">
+        <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <path d="M12 3v1M3 12a9 9 0 0 1 18 0c-1.5-1-3-1-4.5 0-1.5-1-3-1-4.5 0-1.5-1-3-1-4.5 0C6 11 4.5 11 3 12Z" stroke="#f1e6d2" stroke-width="1.6" stroke-linejoin="round" fill="transparent"/>
+          <path d="M12 12v7a2 2 0 0 0 4 0" stroke="#c97b63" stroke-width="1.6" stroke-linecap="round"/>
+        </svg>
+        Brolly Goods
+      </div>
+      <p>© 2026 Brolly Goods — Shelter for every shipment.</p>
+    </div>
+  </footer>
+</body>
+</html>
